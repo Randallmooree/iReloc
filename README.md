@@ -342,3 +342,19 @@ Join our friendly community! We welcome all skill levels.
 | Mailing List | Announcements + deep dives | [Subscribe](https://groups.google.com/g/iReloc-dev) |
 
 Please be respectful and follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+
+
+## Environment Variables
+
+| Variable | Required | Default | Description |
+|----------|----------|---------|-------------|
+| `iReloc_PORT` | No | `8080` | HTTP listen port |
+| `iReloc_DATABASE_URL` | **Yes** | — | JDBC connection string |
+| `iReloc_DATABASE_RandallmooreeNAME` | No | `postgres` | DB username |
+| `iReloc_DATABASE_PASSWORD` | **Yes** | — | DB password |
+| `iReloc_REDIS_URL` | No | — | Redis URL (enables caching) |
+| `iReloc_JWT_SECRET` | **Yes** | — | Signing key for JWT |
+| `iReloc_LOG_LEVEL` | No | `INFO` | `DEBUG`, `INFO`, `WARN`, `ERROR` |
+| `iReloc_FEATURE_*` | No | varies | Enable/disable individual features |
+
+Tip: Use a `.env` file locally — it's gitignored automatically.
