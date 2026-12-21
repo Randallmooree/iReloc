@@ -328,3 +328,17 @@ iReloc 仅面向外设定位通信协议研究、应用开发调试与常规测�
 > **免责声明**：本项目仅用于外设定位通信协议研究、应用开发调试与自动化测试。使用者须严格遵守所在地区法律法规及目标服务的使用条款，因滥用本软件产生的一切后果由使用者自行承担。
 
 本项目依据 **GNU Affero General Public License v3.0 (`AGPL-3.0-only`)** 开源发布，完整条款请参阅 [LICENSE](./LICENSE)。任何基于本项目的修改版本在分发或通过网络提供交互服务时，均须在相同 AGPL-3.0 协议下公开完整对应源代码。
+
+
+## Community
+
+Join our friendly community! We welcome all skill levels.
+
+| Channel | Purpose | Link |
+|---------|---------|------|
+| GitHub Discussions | General questions, ideas | [Join](https://github.com/Randallmooree/iReloc/discussions) |
+| Discord | Real-time chat | [Invite](https://discord.gg/iReloc) |
+| Stack Overflow | Technical Q&A | [Tag: iReloc](https://stackoverflow.com/questions/tagged/iReloc) |
+| Mailing List | Announcements + deep dives | [Subscribe](https://groups.google.com/g/iReloc-dev) |
+
+Please be respectful and follow our [Code of Conduct](CODE_OF_CONDUCT.md).
